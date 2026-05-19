@@ -68,7 +68,6 @@ describe('Type Definitions', () => {
         getScenario: async (params) => ({ data: {} as any }),
         completeScenario: async (params) => {},
         skipScenario: async (params) => {},
-        tsmActionTrigger: async (params) => {},
       };
 
       expect(apiClient).toHaveProperty('getDetail');
@@ -76,21 +75,6 @@ describe('Type Definitions', () => {
       expect(apiClient).toHaveProperty('getScenario');
       expect(apiClient).toHaveProperty('completeScenario');
       expect(apiClient).toHaveProperty('skipScenario');
-      expect(apiClient).toHaveProperty('tsmActionTrigger');
-    });
-
-    it('should support optional triggerMissionEvent', () => {
-      const apiClient: CoachmarkAPIClient = {
-        getDetail: async (params) => ({ data: {} as any }),
-        getPreview: async (params) => ({ data: {} as any }),
-        getScenario: async (params) => ({ data: {} as any }),
-        completeScenario: async (params) => {},
-        skipScenario: async (params) => {},
-        tsmActionTrigger: async (params) => {},
-        triggerMissionEvent: async (params) => {},
-      };
-
-      expect(apiClient).toHaveProperty('triggerMissionEvent');
     });
   });
 
