@@ -27,9 +27,8 @@ The following packages must be installed in your project:
 ```json
 {
   "react": ">=16.8.0",
-  "react-router-dom": ">=6.0.0",
-  "driver.js": ">=1.0.0",
-  "jotai": ">=2.0.0"
+  "react-dom": ">=16.8.0",
+  "driver.js": ">=1.0.0"
 }
 ```
 
