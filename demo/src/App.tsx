@@ -44,10 +44,6 @@ const apiClient: CoachmarkAPIClient = {
   async skipScenario({ scenarioId, data }) {
     console.log('Skipped scenario:', scenarioId);
   },
-
-  async tsmActionTrigger(params) {
-    console.log('TSM action triggered:', params);
-  },
 };
 
 // Mock DOM Utils

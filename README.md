@@ -242,8 +242,6 @@ interface CoachmarkAPIClient {
   getScenario(params: { scenarioId }): Promise<{ data: CoachmarkScenarioData }>;
   completeScenario(params: { scenarioId; data }): Promise<void>;
   skipScenario(params: { scenarioId; data }): Promise<void>;
-  tsmActionTrigger(params): Promise<void>;
-  triggerMissionEvent?(params): Promise<void>;  // Optional
 }
 ```
 

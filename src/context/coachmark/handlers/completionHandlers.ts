@@ -19,7 +19,6 @@ export const createCompletionHandler = ({
   lastKnownPageRef,
   hasSeenHighlightRef,
   hasOnGoingMission,
-  triggerMissionEvent,
 }: any) => {
   const handleCompletion = async (
     options: any,
