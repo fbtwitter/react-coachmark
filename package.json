@@ -1,0 +1,66 @@
+{
+  "name": "react-coachmark",
+  "version": "0.1.0",
+  "description": "A React wrapper around driver.js for guided tours with advanced features like step jumping, custom actions, element readiness checks, and queue management.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "type-check": "tsc --noEmit",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:watch": "vitest --watch",
+    "lint": "eslint src --max-warnings 0",
+    "lint:fix": "eslint src --fix"
+  },
+  "keywords": [
+    "react",
+    "driver.js",
+    "guided-tour",
+    "coachmark",
+    "onboarding",
+    "tutorial",
+    "interactive-tour"
+  ],
+  "author": "Reza Fauzi Augusdi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fbtwitter/react-coachmark"
+  },
+  "homepage": "https://github.com/fbtwitter/react-coachmark#readme",
+  "bugs": {
+    "url": "https://github.com/fbtwitter/react-coachmark/issues"
+  },
+  "peerDependencies": {
+    "driver.js": ">=1.0.0",
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.0.0",
+    "@types/node": "^25.9.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "driver.js": "^1.4.0",
+    "eslint": "^8.0.0",
+    "jsdom": "^29.1.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

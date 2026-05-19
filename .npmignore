@@ -1,0 +1,38 @@
+# Source files
+src/
+.git/
+.github/
+
+# Test files
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+src/__tests__/
+
+# Configuration
+vitest.config.ts
+tsconfig.json
+.eslintrc.*
+.prettierrc
+.gitignore
+.npmignore
+
+# Documentation
+CONTRIBUTING.md
+PUBLISHING.md
+TEST_SUMMARY.md
+
+# CI/CD
+.github/
+*.yml
+*.yaml
+
+# Development
+node_modules/
+npm-debug.log
+yarn-error.log
+.DS_Store
+
+# Build artifacts
+*.map
